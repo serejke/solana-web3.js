@@ -6164,7 +6164,7 @@ export class Connection {
       this._rpcWebSocketIdleTimeout = null;
     }
     if (this._rpcWebSocketHeartbeat) {
-      clearInterval(this._rpcWebSocketHeartbeat);
+      clearInterval(this._rpcWebSocketHeartbeat as NodeJS.Timeout);
       this._rpcWebSocketHeartbeat = null;
     }
 
